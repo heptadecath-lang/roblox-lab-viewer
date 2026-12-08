@@ -1,0 +1,15 @@
+{
+  "source": "heptadecath-lang/roblox-stalker-maps@feature/roblox-stalker-lab",
+  "files": [
+    "docs/MAP.md",
+    "src/ReplicatedStorage/LabLayout.lua",
+    "src/ServerScriptService/Anomalies.server.lua",
+    "src/ServerScriptService/BuildLab.server.lua",
+    "src/ServerScriptService/DoorController.server.lua",
+    "src/ServerScriptService/LabAtmosphere.server.lua",
+    "src/ServerScriptService/LampFlicker.server.lua",
+    "src/ServerScriptService/PlayerSpawn.server.lua",
+    "src/StarterPlayerScripts/KeypadClient.client.lua",
+    "src/StarterPlayerScripts/LabAudio.client.lua"
+  ]
+}
