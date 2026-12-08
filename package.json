@@ -1,0 +1,9 @@
+{
+  "name": "roblox-lab-viewer-web",
+  "private": true,
+  "type": "module",
+  "description": "Веб-часть Android-приложения Lab Viewer (тесты на Node)",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  }
+}
